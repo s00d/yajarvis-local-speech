@@ -1,0 +1,9 @@
+[package]
+name = "speech-example"
+version = "1.0.0"
+edition = "2024"
+
+[dependencies]
+base64 = "0.22"
+jarvis-plugin-sdk = { git = "https://github.com/newfpv/YaJarvis", rev = "959714b", features = ["process"] }
+tokio = { version = "1", features = ["rt", "macros", "io-std"] }

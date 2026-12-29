@@ -1,0 +1,22 @@
+{
+  "id": "speech-example",
+  "name": "Пример распознавания",
+  "version": "1.0.0",
+  "description": "Скачивает запись WAV по ссылке и показывает, что в ней сказано.",
+  "author": "s00d",
+  "kind": "lua",
+  "main": "main.lua",
+  "api": 1,
+  "category": "dev",
+  "icon": "mic",
+  "provides": [],
+  "permissions": ["plugins", "network"],
+  "network_allow": ["192.168.0.0/16", "10.0.0.0/8"],
+  "min_core": "0.11.2",
+  "settings": [
+    { "key": "url", "label": "Ссылка на WAV в домашней сети", "type": "text", "default": "" }
+  ],
+  "actions": [
+    { "id": "recognize", "label": "Распознать" }
+  ]
+}

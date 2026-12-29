@@ -1,0 +1,55 @@
+{
+  "id": "local-speech",
+  "name": "Распознавание речи",
+  "version": "1.0.0",
+  "description": "Речь в текст на самой колонке: без облака, ключей и лимитов. Работает и как шаг STT в «Своём пайплайне», и как общий инструмент для других плагинов. Русский, украинский, английский.",
+  "author": "s00d",
+  "homepage": "https://github.com/s00d/yajarvis-local-speech",
+  "kind": "rust",
+  "main": "local-speech",
+  "arch": "arm64",
+  "api": 2,
+  "category": "assistant",
+  "types": [
+    "stt"
+  ],
+  "icon": "mic",
+  "provides": [
+    "tools",
+    "stt",
+    "local_stt"
+  ],
+  "permissions": [
+    "tools",
+    "network"
+  ],
+  "min_core": "0.11.2",
+  "settings": [
+    {
+      "key": "language",
+      "label": "Язык",
+      "type": "select",
+      "hint": "Язык, если вызывающий его не указал.",
+      "default": "Русский (ru)",
+      "options": [
+        "Русский (ru)",
+        "Украинский (uk)",
+        "Английский (en)"
+      ]
+    },
+    {
+      "key": "hints",
+      "label": "Редкие слова",
+      "type": "text",
+      "hint": "Через запятую: имена, названия, клички, которые распознаются неверно. Чем короче список, тем лучше.",
+      "default": "",
+      "required": false
+    }
+  ],
+  "actions": [
+    {
+      "id": "status",
+      "label": "Проверить"
+    }
+  ]
+}
