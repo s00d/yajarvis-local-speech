@@ -123,3 +123,13 @@ cargo test
 - [yajarvis-tinyasr](https://github.com/ahegaocore/yajarvis-tinyasr) от ahegaocore: первый плагин YaJarvis с этой моделью и источник идеи.
 
 Лицензия [GPL-3.0-or-later](LICENSE), как у TinyASR. Она действует на код плагина и библиотеки. Обращение к плагину из вашего через ядро ваш код в этот проект не включает.
+
+## Станции на Android
+
+Для Яндекс Станции 1 на Android нужен отдельный пакет `jarvis-plugin-android-arm64.zip`: программа для Linux-станций на Android не подходит. Пакет собирается из готового `jarvis-plugin-arm64.zip`, нужен Android NDK r25 или новее:
+
+```sh
+sh scripts/android.sh путь/к/jarvis-plugin-arm64.zip
+```
+
+Релизный workflow добавляет этот пакет в релиз сам.
