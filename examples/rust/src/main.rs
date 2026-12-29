@@ -7,7 +7,7 @@ struct Example(process::HostLink);
 
 /// Готовая функция: скопируйте её в свой плагин.
 async fn recognize(host: &process::HostLink, wav: &[u8]) -> Result<String, String> {
-    let request = json!({"audio_b64": STANDARD.encode(wav), "hints": ["спрунки"]});
+    let request = json!({"audio_b64": STANDARD.encode(wav), "hints": ["зигби"]});
     let reply = host.call_plugin("local-speech", "transcribe_audio", request, 60_000).await?;
     if reply["ok"] != true {
         return Err(match reply["code"].as_str() {

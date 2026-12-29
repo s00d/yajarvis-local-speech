@@ -5,7 +5,7 @@
 local function recognize(audio_b64)
   local reply = jarvis.plugins.call("local-speech", "transcribe_audio", {
     audio_b64 = audio_b64,
-    hints = { "спрунки", "лабубу" },
+    hints = { "зигби", "роутер" },
   }, { timeout_ms = 60000 })
   if reply.ok then return reply.result.text end
   if reply.code == "not_found" then return nil, "Установите и включите плагин «Распознавание речи»" end

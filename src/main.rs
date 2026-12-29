@@ -133,7 +133,7 @@ async fn main() {
 
 #[test]
 fn settings_and_languages() {
-    let settings = json!({"language": "Украинский (uk)", "hints": " спрунки, ,лабубу "});
+    let settings = json!({"language": "Украинский (uk)", "hints": " зигби, ,роутер "});
     let settings = Settings::read(settings.as_object().unwrap());
     assert_eq!((settings.language, settings.hints.len()), ("uk", 2));
     assert_eq!(Settings::read(&Map::new()).language, "ru");
