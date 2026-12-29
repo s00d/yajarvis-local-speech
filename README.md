@@ -1,7 +1,5 @@
 # Распознавание речи для YaJarvis
 
-[![Сборка](https://github.com/s00d/yajarvis-local-speech/actions/workflows/release.yml/badge.svg)](https://github.com/s00d/yajarvis-local-speech/actions/workflows/release.yml)
-
 Плагин [YaJarvis](https://github.com/newfpv/YaJarvis), который переводит речь в текст **на самой колонке**: без облака, ключей и лимитов. Записи никуда не отправляются.
 
 Он нужен для двух вещей:
